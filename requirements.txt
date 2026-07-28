@@ -1,0 +1,11 @@
+openai
+python-dotenv
+langchain
+langchain-core
+langchain-openai
+langchain-community
+langgraph
+duckduckgo-search
+wikipedia
+numexpr
+streamlit
